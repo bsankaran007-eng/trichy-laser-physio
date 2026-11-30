@@ -1,0 +1,6 @@
+{
+  "name": "Physio Care Pain and Laser Clinic",
+  "description": "Physio Care Pain and Laser Clinic in Trichy — Class-IV Advanced Laser Therapy, specialized physiotherapy treatments, appointment scheduling, and patient recovery records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

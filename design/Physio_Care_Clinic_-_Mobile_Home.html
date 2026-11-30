@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-container": "#fcfcff", "secondary-container": "#7bc2ff", "on-primary-container": "#fdfcff", "on-primary-fixed": "#001d31", "on-error": "#ffffff", "tertiary-container": "#007cb1", "on-surface-variant": "#3f4850", "surface-variant": "#dae2fd", "tertiary": "#00628d", "primary": "#006194", "secondary": "#006399", "secondary-fixed-dim": "#94ccff", "primary-fixed-dim": "#93ccff", "surface-bright": "#faf8ff", "on-primary-fixed-variant": "#004b73", "inverse-primary": "#93ccff", "on-tertiary": "#ffffff", "secondary-fixed": "#cde5ff", "surface-tint": "#006398", "outline-variant": "#bfc7d2", "tertiary-fixed": "#c9e6ff", "surface-container-low": "#f2f3ff", "on-secondary": "#ffffff", "on-secondary-container": "#004f7b", "on-secondary-fixed-variant": "#004b74", "surface-container-highest": "#dae2fd", "error-container": "#ffdad6", "on-surface": "#131b2e", "on-tertiary-fixed-variant": "#004c6e", "error": "#ba1a1a", "outline": "#707881", "surface-container": "#eaedff", "background": "#faf8ff", "on-background": "#131b2e", "surface": "#faf8ff", "primary-fixed": "#cce5ff", "surface-container-lowest": "#ffffff", "on-error-container": "#93000a", "inverse-surface": "#283044", "inverse-on-surface": "#eef0ff", "primary-container": "#007bb9", "on-tertiary-fixed": "#001e2f", "surface-container-high": "#e2e7ff", "surface-dim": "#d2d9f4", "on-secondary-fixed": "#001d32", "tertiary-fixed-dim": "#89ceff", "on-primary": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "gutter": "1.5rem", "space-lg": "1.5rem", "gutter-mobile": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-mobile": "1.25rem", "space-xl": "2.5rem", "margin": "3rem" }, "fontFamily": { "label-md": ["JetBrains Mono"], "headline-xl": ["Manrope"], "headline-sm": ["Manrope"], "body-md": ["Manrope"], "body-lg": ["Manrope"], "headline-lg-mobile": ["Manrope"], "headline-xl-mobile": ["Manrope"], "headline-lg": ["Manrope"], "headline-md": ["Manrope"], "body-sm": ["Manrope"], "label-sm": ["JetBrains Mono"] }, "fontSize": { "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.04em", "fontWeight": "500" }], "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-xl-mobile": ["34px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-28 px-gutter-mobile flex flex-col justify-center gap-space-xs"><div class="flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="Physio Care Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDAhPzpJhup96O8NRc-Re0V0yLcLvcgQgAiRymog1TXQslQgwJPTF4HjoyK5ULzIk4B7bkAKCJSFplcV6zXsjGG-vuBAKdm-fuSlaO7_og9L_JNlvVqWXrGaHuxvgJIt2pYHjH16GZaoiyftrGw3n2tRH9n9OEnnBYYf-Mp2N1flqDShsrM74zCTm3sov8OTHX0QxmfzrSuOZ_IO1K14v6ihOjZYtEIuN9VaFWJZg"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold leading-tight">Physio Care</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Clinic Home</span></div></div><div class="flex items-center gap-space-xs"><a aria-label="Call Clinic" class="w-11 h-11 rounded-full bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container transition-colors" href="tel:09994539505"><span class="material-symbols-outlined text-[20px]">call</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="flex items-center"><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm"><span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span><span>Open Mon-Sat: 9AM - 8:30PM</span></div></div></div></header><main class="flex flex-col relative w-full px-gutter-mobile pt-28 pb-36 bg-surface"><div class="flex flex-col w-full gap-space-lg">
+<!-- 1. Top Notification / Status Strip -->
+<section class="flex flex-col gap-space-xs">
+<div class="bg-surface-container-high rounded-xl p-space-sm flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0">location_on</span>
+<p class="font-body-sm text-body-sm text-on-surface truncate">
+          80 Feet Rd, Thillai Nagar area, Trichy
+        </p>
+</div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest text-emerald-600 shadow-sm shrink-0">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+<span class="font-label-sm text-label-sm font-semibold text-emerald-700">Doctor Available Today</span>
+</div>
+</div>
+</section>
+<!-- 2. Hero Section -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px] text-primary">bolt</span>
+        Class-IV Advanced Laser Therapy
+      </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary">verified</span>
+        ISO Certified Standards
+      </span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-extrabold tracking-tight">
+        Advanced Laser Therapy &amp; Fast, Lasting Pain Relief on 80 Feet Rd, Trichy
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Non-surgical pain management for acute &amp; chronic joint pain, spine disorders, sciatica, and sports injuries with medical-grade laser precision.
+      </p>
+</div>
+<!-- Dual Hero Action Buttons -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<a class="w-full min-h-[48px] bg-emerald-600 text-white rounded-xl font-headline-sm text-body-sm font-semibold flex items-center justify-center gap-2 shadow-md hover:bg-emerald-700 active:scale-[0.98] transition-all" href="https://wa.me/919994539505?text=Hi%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Physio%20Care%20Clinic." rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Book Appointment on WhatsApp</span>
+</a>
+<a class="w-full min-h-[48px] bg-surface-container-high text-primary rounded-xl font-headline-sm text-body-sm font-semibold flex items-center justify-center gap-2 hover:bg-surface-container-highest active:scale-[0.98] transition-all" href="tel:09994539505">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span>Call: 099945 39505</span>
+</a>
+</div>
+<!-- Quick Trust Badges Strip -->
+<div class="grid grid-cols-3 gap-space-xs pt-space-xs">
+<div class="bg-surface-container-low rounded-lg p-2 flex flex-col items-center text-center gap-1">
+<span class="material-symbols-outlined text-primary text-[20px]">healing</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium leading-tight">No Surgery Required</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2 flex flex-col items-center text-center gap-1">
+<span class="material-symbols-outlined text-tertiary text-[20px]">adjust</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium leading-tight">Targeted Deep Relief</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2 flex flex-col items-center text-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">badge</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium leading-tight">Certified Specialists</span>
+</div>
+</div>
+</section>
+<!-- 3. Trust Highlights Bar (Horizontal stat cards) -->
+<section class="flex flex-col gap-space-xs">
+<div class="grid grid-cols-1 gap-space-xs">
+<!-- Card 1: Google Rating -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-amber-50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-amber-500 text-[26px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">4.9</span>
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium">Google Reviews (80+ Verified)</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full font-semibold">Top Rated</span>
+</div>
+<!-- Card 2: Modern Equipment -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[26px]">radiology</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md text-on-surface font-bold">Modern Laser Equipment</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Deep photobiomodulation &amp; FDA-cleared</span>
+</div>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold">905nm</span>
+</div>
+<!-- Card 3: Mobility Recovery Rate -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container text-[26px]">sprint</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md text-on-surface font-bold">Fast Mobility Recovery</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Noticeable relief within 3–5 sessions</span>
+</div>
+</div>
+<span class="font-headline-sm text-headline-sm text-secondary font-black">85%+</span>
+</div>
+</div>
+</section>
+<!-- Visual Clinic Highlight Strip -->
+<section class="bg-surface-container-lowest rounded-xl p-space-sm shadow-sm flex flex-col gap-space-xs">
+<div class="relative w-full h-44 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern clinical physiotherapy room in Trichy with high-intensity laser therapy equipment, clean ergonomic treatment bed, soft ambient clinical cyan and warm lighting, professional medical atmosphere with surgical precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBwCEet0lzXGgWSN1kuVAq-zN9oPAA1YlKdvOAX3nXsdVjYw-jDVQ35HrfWBQ64NvVcWykVXmYBTCfhyLLIvPgzQee7XZefdt3BgAdajynXzirlSX8Su5o3ZTC3qWIZCJkyT90O2pujpRtUF01nlXwlRIE804HmWlx082JHw2jXkFfPnEGq5HQPtEI6W8zWoGsQsPTLmgp2_LJCNT7rV7Q8LUjEc4cW16hGPEk5A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent flex items-end p-space-sm">
+<div class="flex items-center justify-between w-full text-white">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">80 Feet Road Center</span>
+<span class="font-headline-sm text-body-md font-bold">Sanitized, Dedicated Treatment Suites</span>
+</div>
+<span class="material-symbols-outlined text-[24px] text-white">check_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Core Treatments Section -->
+<section class="flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary font-bold tracking-wider uppercase">Clinical Focus</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-extrabold tracking-tight">Specialized Clinical Treatments</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Targeted protocols engineered for immediate pain reduction and lasting biomechanical restoration.
+      </p>
+</div>
+<!-- 2x2 Grid for Treatments -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<!-- Treatment 1: Laser Pain Therapy -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[22px]">flare</span>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed-variant px-2.5 py-0.5 rounded-full font-semibold">Rapid Relief</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold pt-1">Advanced Laser Pain Therapy</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            High-intensity photobiomodulation for deep-seated joint inflammation, arthritis, tendonitis, and acute nerve pain.
+          </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex flex-wrap gap-1">
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded">Arthritis</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded">Nerve Pain</span>
+</div>
+<a class="text-primary font-label-md text-label-md font-semibold flex items-center gap-0.5" href="https://wa.me/919994539505?text=I%20am%20interested%20in%20Laser%20Pain%20Therapy">
+            Book <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Treatment 2: Slip Disc & Sciatica -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary text-[22px]">accessibility_new</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2.5 py-0.5 rounded-full font-semibold">Targeted Spine</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold pt-1">Slip Disc &amp; Sciatica Care</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Targeted non-invasive decompression, radiating leg pain relief, and personalized lumbar spine stabilization routines.
+          </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex flex-wrap gap-1">
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded">Disc Bulge</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded">Sciatica</span>
+</div>
+<a class="text-primary font-label-md text-label-md font-semibold flex items-center gap-0.5" href="https://wa.me/919994539505?text=I%20am%20interested%20in%20Slip%20Disc%20and%20Sciatica%20Care">
+            Book <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Treatment 3: Shoulder & Knee Rehabilitation -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-[22px]">sports_gymnastics</span>
+</div>
+<span class="font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed-variant px-2.5 py-0.5 rounded-full font-semibold">Mobility First</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold pt-1">Shoulder &amp; Knee Rehab</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Frozen shoulder mobilization, rotator cuff repair protocols, and knee osteoarthritis pain relief without cortisone injections.
+          </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex flex-wrap gap-1">
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded">Frozen Shoulder</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded">Knee OA</span>
+</div>
+<a class="text-primary font-label-md text-label-md font-semibold flex items-center gap-0.5" href="https://wa.me/919994539505?text=I%20am%20interested%20in%20Shoulder%20and%20Knee%20Rehab">
+            Book <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Treatment 4: Sports & Muscle Recovery -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[22px]">fitness_center</span>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-2.5 py-0.5 rounded-full font-semibold">Athletic Recovery</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold pt-1">Sports &amp; Muscle Recovery</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Athletic sprains, ligament recovery, trigger point release, and rapid return-to-sport biomechanical reconditioning.
+          </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex flex-wrap gap-1">
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded">Sprains</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant px-2 py-0.5 rounded">Trigger Points</span>
+</div>
+<a class="text-primary font-label-md text-label-md font-semibold flex items-center gap-0.5" href="https://wa.me/919994539505?text=I%20am%20interested%20in%20Sports%20Injury%20Recovery">
+            Book <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. How Laser Therapy Works (3-Step Visual Process) -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary font-bold tracking-wider uppercase">Clinical Protocol</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-extrabold tracking-tight">How Laser Therapy Works</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">A comfortable, non-surgical path to natural healing.</p>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Step 1 -->
+<div class="flex items-start gap-space-sm p-space-sm bg-surface-container-low rounded-xl">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline-sm text-body-sm font-bold shrink-0">
+          01
+        </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-body-md text-on-surface font-bold">In-depth Assessment &amp; Diagnosis</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Comprehensive physical evaluation, postural screening, and pinpointing precise neuromuscular inflammation points.
+          </p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-start gap-space-sm p-space-sm bg-surface-container-low rounded-xl">
+<div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center font-headline-sm text-body-sm font-bold shrink-0">
+          02
+        </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-body-md text-on-surface font-bold">Deep-Penetrating Laser Therapy</span>
+<span class="font-label-sm text-label-sm bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-medium">Zero Pain</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Therapeutic photon wavelengths penetrate up to 10cm into damaged tissue, releasing cellular ATP and providing soothing warmth.
+          </p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex items-start gap-space-sm p-space-sm bg-surface-container-low rounded-xl">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-headline-sm text-body-sm font-bold shrink-0">
+          03
+        </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-body-md text-on-surface font-bold">Guided Mobility &amp; Strengthening</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Supervised progressive joint stabilization exercises to restore natural motion patterns and permanently prevent recurrence.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Patient Review Section -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary font-bold tracking-wider uppercase">Verified Results</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-extrabold tracking-tight">Real Patient Experiences</h2>
+</div>
+<div class="flex items-center gap-1 bg-amber-50 px-3 py-1 rounded-full shrink-0">
+<span class="material-symbols-outlined text-amber-500 text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-headline-sm text-body-sm text-on-surface font-bold">4.9/5</span>
+</div>
+</div>
+<!-- Featured Testimonial Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">Verified Google Review</span>
+</div>
+<blockquote class="font-body-md text-body-md text-on-surface italic">
+        "Within a few sessions, my pain reduced and mobility improved. The doctor carefully diagnosed my severe back spasm and the laser therapy provided immediate relief without any injections."
+      </blockquote>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-primary flex items-center justify-center font-bold font-headline-sm text-body-sm">
+            K
+          </div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-sm text-on-surface font-bold">Verified Google Reviewer</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Trichy Resident • Back Spasm Case</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-emerald-600 text-[20px]">verified</span>
+</div>
+</div>
+<!-- Hygiene & Clinic Experience Card -->
+<div class="bg-surface-container-high rounded-xl p-space-sm flex items-center gap-space-sm shadow-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">clean_hands</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">
+<span class="font-semibold text-primary">Spotless Clinic Environment:</span> Highly appreciated by patients for attentive staff, private therapy cubicles, and gentle bedside care.
+      </p>
+</div>
+</section>
+<!-- 7. Clinic Details & Location Block -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Physio Care Pain &amp; Laser Clinic</h3>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Trichy's Premier Laser Physiotherapy Center</span>
+</div>
+<span class="w-3 h-3 rounded-full bg-emerald-500 shrink-0"></span>
+</div>
+<!-- Map View -->
+<div class="w-full h-44 rounded-xl overflow-hidden shadow-inner relative flex items-end p-space-sm" data-location="80 Feet Road, Thillai Nagar, Tiruchirappalli, Tamil Nadu" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBuCcc9SA07AK-DtBkAHXUaW-2dPFG_GvsFAGOnaOogFZ7_igbA0bHpVA9IY4mf24O7O-i86mEmBIWTZxE2NF6xqv5Ra24l_VYJHdeEnQHvugSUOiIhG6ukZfShbRel3jQyP9tKevpFrHb-rwlbyt7ElPZYdks6BxXQGMuHPpCXAUsiCH-cAJJ6yCmsLdp85aYDM4q3TSvRSh9B14jI9-q36dl6zT9Uyz9XuI-tag')">
+<div class="bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-lg flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">near_me</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">80 Feet Road, Trichy</span>
+</div>
+</div>
+<!-- Detailed Address & Contact Info -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">pin_drop</span>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">E:48/2, 10th Cross, 80 Feet Rd, Tiruchirappalli (Trichy), Tamil Nadu</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Landmark: Easily accessible with ample parking on 80 Feet Road</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">schedule</span>
+<span class="font-body-sm text-body-sm text-on-surface">Mon – Sat: 9:00 AM – 8:30 PM <span class="text-on-surface-variant font-label-sm">(Sun by Appt)</span></span>
+</div>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">call</span>
+<a class="font-body-sm text-body-sm text-primary font-bold" href="tel:09994539505">099945 39505</a>
+</div>
+</div>
+<!-- Direction & Call Quick Buttons -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<a class="min-h-[48px] bg-surface-container text-on-surface rounded-xl font-headline-sm text-body-sm font-semibold flex items-center justify-center gap-1.5 hover:bg-surface-container-high transition-all" href="https://maps.google.com/?q=Physio+Care+Pain+and+Laser+Clinic+80+Feet+Road+Tiruchirappalli" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-primary">directions</span>
+<span>Get Directions</span>
+</a>
+<a class="min-h-[48px] bg-primary text-on-primary rounded-xl font-headline-sm text-body-sm font-semibold flex items-center justify-center gap-1.5 hover:bg-primary-container transition-all" href="tel:09994539505">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Call Clinic</span>
+</a>
+</div>
+<!-- Disclaimer & Copyright -->
+<div class="pt-space-xs flex flex-col gap-1 text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-tight">
+        Physio Care Pain and Laser Clinic © 2025. Providing evidence-based physiotherapy and pain relief in Trichy.
+      </p>
+</div>
+</section>
+</div></main><div class="fixed bottom-16 inset-x-0 z-40 px-gutter-mobile pb-space-xs pointer-events-none"><div class="flex items-center gap-space-sm max-w-md mx-auto pointer-events-auto"><a class="flex-1 h-12 bg-primary text-on-primary rounded-xl font-headline-sm text-body-sm font-semibold flex items-center justify-center gap-2 shadow-[0_10px_25px_-5px_rgba(0,97,148,0.25)] hover:bg-primary-container transition-all" href="https://wa.me/919994539505?text=Hi%2C%20I%20would%20like%20to%20book%20a%20physiotherapy%20or%20laser%20consultation." rel="noopener" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span><span>WhatsApp Booking</span></a><a class="h-12 px-4 bg-surface-container-lowest text-on-surface rounded-xl font-headline-sm text-body-sm font-semibold flex items-center justify-center gap-1.5 shadow-[0_1px_8px_rgba(0,0,0,0.06)] hover:bg-surface-container-low transition-all" href="tel:09994539505"><span class="material-symbols-outlined text-primary text-[20px]">call</span><span>Call Clinic</span></a></div></div><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 transition-colors text-primary font-semibold" data-path="clinic-home" href="#"><span class="material-symbols-outlined text-[22px]">medical_services</span><span class="font-label-sm text-label-sm">Home</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="laser-treatments" href="#"><span class="material-symbols-outlined text-[22px]">radiology</span><span class="font-label-sm text-label-sm">Laser Care</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="book-consultation" href="#"><span class="material-symbols-outlined text-[22px]">calendar_month</span><span class="font-label-sm text-label-sm">Schedule</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="patient-portal" href="#"><span class="material-symbols-outlined text-[22px]">clinical_notes</span><span class="font-label-sm text-label-sm">Records</span></a></div></nav></body></html>
